@@ -1,0 +1,314 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Oswald, sans-serif;
+}
+
+header {
+  /* background-color: green; */
+  padding: 30px 0 30px 0;
+  position: absolute;
+  width: 100%;
+  border-bottom: 1px solid rgb(174, 173, 173);
+}
+
+.container {
+  width: 80%;
+  margin: 0 auto;
+}
+
+.header__content {
+  display: flex;
+  justify-content: space-between;
+  /* background-color: yellow; */
+  align-items: center;
+}
+.header__content .brand {
+  text-decoration: none;
+  font-size: 32px;
+  color: whitesmoke;
+}
+
+.header__content .menu ul {
+  /* xoa dau cham tron truoc li */
+  list-style: none;
+}
+.header__content .menu ul li {
+  display: inline;
+  /* background-color: greenyellow; */
+  margin-left: 32px;
+}
+.header__content .menu ul li a {
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+  transition: all 0.5s;
+  color: rgb(255, 255, 255);
+  text-transform: uppercase;
+}
+.header__content .menu ul li a:hover {
+  color: rgb(230, 43, 74);
+}
+.header__content .menu ul li.active a {
+  color: rgb(230, 43, 74);
+}
+
+/* ----------------header------------ */
+
+.caraousel {
+  background-image: url("./../images/home_slider.jpg");
+  height: 700px;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.caraousel__content {
+  text-align: center;
+  color: rgb(255, 255, 255);
+}
+
+.caraousel__content p {
+  font-size: 25px;
+  margin-bottom: 26px;
+  font-weight: 400;
+}
+.caraousel__content h1 {
+  font-size: 75px;
+  font-weight: 700;
+  margin-bottom: 26px;
+  margin-bottom: 32px;
+}
+.caraousel__content button {
+  font-size: 16px;
+  font-family: Arial;
+  background-color: rgb(230, 43, 74);
+  padding: 16px 30px 16px 30px;
+  color: rgb(255, 255, 255);
+  border-radius: 3px;
+  border: 1px solid rgb(230, 43, 74);
+  cursor: pointer;
+  margin-bottom: 58px;
+  transition: all 0.2s;
+}
+.caraousel__content button:hover {
+  background-color: rgb(175, 34, 56);
+}
+.caraousel__content .arrow__down {
+  font-size: 32px;
+}
+.service {
+  background-color: rgb(0, 0, 0);
+}
+.text-center {
+  text-align: center;
+}
+.py-90 {
+  padding: 90px 0 90px 0;
+}
+.title p {
+  font-size: 14px;
+  font-weight: 300;
+  color: rgb(230, 43, 74);
+  padding-bottom: 25px;
+}
+.title h2 {
+  font-size: 40px;
+  font-weight: bold;
+  color: rgb(255, 255, 255);
+  padding-bottom: 40px;
+  line-height: 60px;
+}
+.title p:last-of-type {
+  font-size: 16px;
+  font-weight: bold;
+  color: rgb(136, 136, 136);
+}
+
+.service__content .service__slider {
+  display: flex;
+}
+
+.service__content .service__slider .slider__item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: rgb(255, 255, 255);
+  height: 230px;
+  width: 20%;
+  margin: 10px;
+  position: relative;
+}
+.service__content .service__slider .slider__item i {
+  font-size: 50px;
+  color: rgb(136, 136, 136);
+}
+.service__content .service__slider .slider__item p {
+  font-size: 14px;
+  font-weight: 400;
+  color: rgb(132, 132, 130);
+}
+
+.service__content .service__slider .slider__item:hover::after {
+  height: 100%;
+}
+.service__content .service__slider .slider__item::after {
+  content: "";
+  width: 5px;
+  height: 0;
+  background-color: red;
+  position: absolute;
+  top: 0;
+  right: 0;
+  transition: all 0.2s;
+}
+.slick-dots li.slick-active button:before {
+  color: red;
+}
+.slick-dots li button:before {
+  color: white;
+  font-size: 12px;
+}
+
+/* ----------------service - caraousel------------ */
+
+.blog .blog__title p {
+  font-size: 14px;
+  font-weight: 400;
+  color: rgb(136, 136, 136);
+}
+.blog .blog__title h2 {
+  margin-top: 30px;
+  font-size: 40px;
+  font-weight: 700;
+  color: black;
+}
+.blog .blog__title p:last-of-type {
+  margin-top: 40px;
+  font-size: 16px;
+  font-weight: bold;
+  color: rgb(136, 136, 136);
+}
+.blog__content {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+}
+.blog__content .blog__item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.blog__content .item__1 {
+  /* grid-column: start (cột bắt đầu) / span số cột chiếm; */
+  grid-column: 1 / span 2;
+  /* grid-column: start (dong bắt đầu) / span số dong chiếm; */
+  grid-row: 1 / span 2;
+}
+.blog__content .item__10 {
+  grid-column: 3 / span 2;
+  grid-row: 3 / span 2;
+}
+
+/* lam mang phu */
+.blog__content .blog__item {
+  position: relative;
+}
+
+.blog .blog__content .blog__item .blog_item_overlay {
+  background-color: rgb(175, 119, 119);
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  transition: all 0,7s;
+}
+.blog .blog__content .blog__item:hover .blog_item_overlay{
+  opacity: 0.4;
+}
+
+.blog .blog__content .blog__item .blog_item_overlay .overlay_icon i {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  color: black;
+  padding: 12px;
+  background-color: rgb(255, 255, 255);
+  transition: all 0.8s;
+  cursor: pointer;
+  transform: translateY(50px);
+}
+.blog .blog__content .blog__item:hover .blog_item_overlay .overlay_icon i{
+  transform: translateY(0);
+}
+.blog .blog__content .blog__item .blog_item_overlay .overlay_text {
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+  color: rgb(255, 255, 255);
+  font-size: 19px;
+  transform: translateY(60px);
+   transition: all 0.8s;
+}
+.blog .blog__content .blog__item:hover .blog_item_overlay .overlay_text{
+  transform: translateY(0);
+}
+
+
+
+.blog .blog__content .blog__item .blog_item_overlay .overlay_icon:hover {
+  color: rgb(255, 255, 255);
+  background-color: black;
+}
+
+
+/* ----------------service - caraousel------------ */
+
+.statistic{
+  background-color: black;
+  color: 
+rgb(255, 255, 255);
+}
+
+.statistic__content{
+  display: flex;
+  justify-content: space-between;
+}
+
+.statistic__item{
+  align-items: center;
+}
+
+.statistic__item p{
+  font-size: 60px;
+  font-weight: 300;
+
+}
+
+/* ----------------service - statistic------------ */
+.digital{
+  background-image: url("../images/bussiness_img_1.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+
+}
+.title h1{
+  font-size: 50px;
+  font-weight: 400;
+  color:
+rgb(255, 255, 255) ;
+}
+
+.title p:last-of-type{
+  font-size: 16px;
+  font-weight: bold;
+  color: rgb(136, 136, 136);
+  margin-top: 32px;
+}
